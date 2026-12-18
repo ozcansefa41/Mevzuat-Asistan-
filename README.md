@@ -1,2 +1,2 @@
-# Mevzuat-Asistan-
+# Mevzuat-Asistani
 AI Asistanı
